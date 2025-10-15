@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact Me — Ashanpreet Kaur</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-content">
+        <h1><i class="fas fa-envelope"></i> Let's Connect!</h1>
+        <p class="subtitle">Ready to collaborate on amazing projects</p>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-item"><i class="fas fa-home"></i> Home</a>
+        <a href="hobbies.html" class="nav-item"><i class="fas fa-heart"></i> Hobbies</a>
+        <a href="interests.html" class="nav-item"><i class="fas fa-star"></i> Interests</a>
+        <a href="projects.html" class="nav-item"><i class="fas fa-code"></i> Projects</a>
+        <a href="contact.html" class="nav-item active"><i class="fas fa-envelope"></i> Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-handshake card-icon"></i>
+        <h2>Get In Touch</h2>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info">
+          <p class="contact-intro">
+            I'm always excited to connect with fellow developers, potential collaborators, or anyone interested in technology! 
+            Whether you have a project idea, want to discuss programming, or just say hello, I'd love to hear from you.
+          </p>
+          
+          <div class="contact-methods">
+            <div class="contact-item" onclick="openContactForm()">
+              <div class="contact-icon">
+                <i class="fas fa-paper-plane"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Send Me a Message</h3>
+                <p>Quick and easy contact form</p>
+                <span class="contact-cta">Click to open form <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+
+            <div class="contact-item" onclick="showStudentInfo()">
+              <div class="contact-icon">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Student at Sault College</h3>
+                <p>Computer Programming Program</p>
+                <span class="contact-cta">View academic info <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+
+            <div class="contact-item" onclick="showLocationInfo()">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Based in Brampton, ON</h3>
+                <p>Available for local meetups</p>
+                <span class="contact-cta">View location <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+
+            <div class="contact-item" onclick="showAvailability()">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Response Time</h3>
+                <p>Usually within 24 hours</p>
+                <span class="contact-cta">See availability <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-lightbulb card-icon"></i>
+        <h2>Let's Collaborate On</h2>
+      </div>
+      <div class="collaboration-grid">
+        <div class="collab-item">
+          <i class="fas fa-laptop-code"></i>
+          <h3>Web Development</h3>
+          <p>Building responsive, interactive websites and web applications</p>
+        </div>
+        <div class="collab-item">
+          <i class="fas fa-mobile-alt"></i>
+          <h3>UI/UX Design</h3>
+          <p>Creating beautiful, user-friendly interfaces and experiences</p>
+        </div>
+        <div class="collab-item">
+          <i class="fas fa-database"></i>
+          <h3>Programming Projects</h3>
+          <p>Collaborating on coding challenges and software development</p>
+        </div>
+        <div class="collab-item">
+          <i class="fas fa-graduation-cap"></i>
+          <h3>Study Groups</h3>
+          <p>Learning together and sharing programming knowledge</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-rocket card-icon"></i>
+        <h2>Quick Actions</h2>
+      </div>
+      <div class="quick-actions">
+        <button class="action-btn primary" onclick="downloadResume()">
+          <i class="fas fa-download"></i>
+          <span>Download Resume</span>
+        </button>
+        <button class="action-btn secondary" onclick="viewProjects()">
+          <i class="fas fa-code"></i>
+          <span>View My Projects</span>
+        </button>
+        <button class="action-btn tertiary" onclick="scheduleCall()">
+          <i class="fas fa-calendar"></i>
+          <span>Schedule a Call</span>
+        </button>
+        <button class="action-btn quaternary" onclick="sendQuickMessage()">
+          <i class="fas fa-comments"></i>
+          <span>Quick Message</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><i class="fas fa-arrow-left"></i> <a href="index.html" style="color: #667eea; text-decoration: none;">Back to Home</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function openContactForm() {
+      const modal = createModal('Contact Form', `
+        <div class="contact-form">
+          <form id="contactForm" onsubmit="submitForm(event)">
+            <div class="form-group">
+              <label for="name"><i class="fas fa-user"></i> Full Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="subject"><i class="fas fa-tag"></i> Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="">Choose a topic...</option>
+                <option value="collaboration">Project Collaboration</option>
+                <option value="networking">Networking</option>
+                <option value="study">Study Partner</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message"><i class="fas fa-comment"></i> Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project idea or what you'd like to discuss..."></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="modal-button primary">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+              <button type="button" onclick="closeModal()" class="modal-button secondary">Cancel</button>
+            </div>
+          </form>
+        </div>
+      `);
+    }
+
+    function showStudentInfo() {
+      const modal = createModal('Academic Information', `
+        <div class="academic-info">
+          <div class="info-block">
+            <i class="fas fa-university"></i>
+            <h3>Sault College Trios</h3>
+            <p>Computer Programming Program</p>
+          </div>
+          <div class="info-block">
+            <i class="fas fa-calendar-alt"></i>
+            <h3>Current Status</h3>
+            <p>First Year Student - Fall 2025</p>
+          </div>
+          <div class="info-block">
+            <i class="fas fa-star"></i>
+            <h3>Focus Areas</h3>
+            <p>Web Development, Software Engineering, Database Management</p>
+          </div>
+          <div class="info-block">
+            <i class="fas fa-trophy"></i>
+            <h3>Goals</h3>
+            <p>Building innovative solutions and gaining real-world experience</p>
+          </div>
+        </div>
+      `);
+    }
+
+    function showLocationInfo() {
+      const modal = createModal('Location & Availability', `
+        <div class="location-info">
+          <div class="location-item">
+            <i class="fas fa-home"></i>
+            <h3>Current Location</h3>
+            <p>Brampton, Ontario, Canada</p>
+            <a href="https://maps.app.goo.gl/SkHqK9AXmoF6EQUH9" target="_blank" class="location-link">
+              <i class="fas fa-map-marked-alt"></i> View on Map
+            </a>
+          </div>
+          <div class="location-item">
+            <i class="fas fa-coffee"></i>
+            <h3>Available For</h3>
+            <ul>
+              <li>Coffee meetings in Brampton/GTA</li>
+              <li>Study groups and coding sessions</li>
+              <li>Tech meetups and networking events</li>
+              <li>Virtual collaboration worldwide</li>
+            </ul>
+          </div>
+        </div>
+      `);
+    }
+
+    function showAvailability() {
+      const modal = createModal('Availability & Response Time', `
+        <div class="availability-info">
+          <div class="time-block">
+            <i class="fas fa-clock"></i>
+            <h3>Response Time</h3>
+            <p>I typically respond within <strong>12-24 hours</strong> during weekdays.</p>
+          </div>
+          <div class="time-block">
+            <i class="fas fa-calendar-week"></i>
+            <h3>Best Times to Reach Me</h3>
+            <ul>
+              <li><strong>Weekdays:</strong> 9 AM - 6 PM EST</li>
+              <li><strong>Weekends:</strong> 10 AM - 4 PM EST</li>
+              <li><strong>Study Hours:</strong> Evenings after 7 PM</li>
+            </ul>
+          </div>
+          <div class="time-block">
+            <i class="fas fa-exclamation-circle"></i>
+            <h3>Please Note</h3>
+            <p>During exam periods, responses may take 24-48 hours. I appreciate your patience!</p>
+          </div>
+        </div>
+      `);
+    }
+
+    function createModal(title, content) {
+      const modal = document.createElement('div');
+      modal.className = 'location-modal';
+      modal.innerHTML = `
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2><i class="fas fa-info-circle"></i> ${title}</h2>
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+          </div>
+          <div class="modal-body">
+            ${content}
+          </div>
+        </div>
+      `;
+      document.body.appendChild(modal);
+      setTimeout(() => modal.classList.add('show'), 10);
+      return modal;
+    }
+
+    function closeModal() {
+      const modal = document.querySelector('.location-modal');
+      if (modal) {
+        modal.classList.add('hide');
+        setTimeout(() => {
+          if (modal.parentNode) {
+            modal.parentNode.removeChild(modal);
+          }
+        }, 300);
+      }
+    }
+
+    function submitForm(event) {
+      event.preventDefault();
+      const formData = new FormData(event.target);
+      const name = formData.get('name');
+      
+      // Simulate form submission
+      setTimeout(() => {
+        alert(`Thank you, ${name}! Your message has been received. I'll get back to you within 24 hours!`);
+        closeModal();
+      }, 1000);
+    }
+
+    function downloadResume() {
+      alert('📄 Resume Download\n\nI\'m currently preparing my professional resume. It will be available for download soon!\n\nIn the meantime, feel free to explore my projects and contact me directly.');
+    }
+
+    function viewProjects() {
+      window.location.href = 'projects.html';
+    }
+
+    function scheduleCall() {
+      const modal = createModal('Schedule a Call', `
+        <div class="schedule-info">
+          <p>I'd love to chat with you! Here are some ways we can connect:</p>
+          <div class="schedule-options">
+            <div class="schedule-option">
+              <i class="fas fa-video"></i>
+              <h4>Video Call</h4>
+              <p>Perfect for project discussions and collaboration planning</p>
+            </div>
+            <div class="schedule-option">
+              <i class="fas fa-phone"></i>
+              <h4>Phone Call</h4>
+              <p>Quick conversations and initial introductions</p>
+            </div>
+            <div class="schedule-option">
+              <i class="fas fa-coffee"></i>
+              <h4>In-Person Meeting</h4>
+              <p>Coffee meetups in the Brampton/GTA area</p>
+            </div>
+          </div>
+          <p><strong>To schedule:</strong> Please use the contact form and mention your preferred meeting type and available times!</p>
+        </div>
+      `);
+    }
+
+    function sendQuickMessage() {
+      const message = prompt('✨ Quick Message\n\nWhat would you like to tell me? (I\'ll receive this as a notification)');
+      if (message && message.trim()) {
+        alert('📨 Message Sent!\n\nThanks for your message: "' + message + '"\n\nI\'ll get back to you soon!');
+      }
+    }
+
+    // Close modal when clicking outside
+    document.addEventListener('click', function(e) {
+      if (e.target.classList.contains('location-modal')) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>

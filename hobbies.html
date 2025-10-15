@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hobbies — Ashanpreet Kaur</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-content">
+        <h1><i class="fas fa-heart"></i> My Hobbies & Passions</h1>
+        <p class="subtitle">What drives my creativity and passion every day</p>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-item"><i class="fas fa-home"></i> Home</a>
+        <a href="hobbies.html" class="nav-item active"><i class="fas fa-heart"></i> Hobbies</a>
+        <a href="interests.html" class="nav-item"><i class="fas fa-star"></i> Interests</a>
+        <a href="projects.html" class="nav-item"><i class="fas fa-code"></i> Projects</a>
+        <a href="contact.html" class="nav-item"><i class="fas fa-envelope"></i> Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-laptop-code card-icon"></i>
+        <h2>Programming & Technology</h2>
+      </div>
+      <div class="hobby-grid">
+        <div class="hobby-item">
+          <i class="fas fa-code"></i>
+          <h3>Learning New Languages</h3>
+          <p>Exploring programming languages and frameworks to expand my technical skills</p>
+          <button onclick="showHobbyDetails('programming')" class="hobby-btn blue-btn">
+            <i class="fas fa-laptop-code"></i> Explore My Coding Journey
+          </button>
+        </div>
+        <div class="hobby-item">
+          <i class="fas fa-rocket"></i>
+          <h3>Building Web Apps</h3>
+          <p>Creating exciting web applications and interactive projects</p>
+          <button onclick="showHobbyDetails('webapps')" class="hobby-btn purple-btn">
+            <i class="fas fa-globe-americas"></i> See My Web Projects
+          </button>
+        </div>
+        <div class="hobby-item">
+          <i class="fas fa-robot"></i>
+          <h3>AI & Emerging Tech</h3>
+          <p>Reading about artificial intelligence and cutting-edge technologies</p>
+          <button onclick="showHobbyDetails('ai')" class="hobby-btn green-btn">
+            <i class="fas fa-brain"></i> Discover AI Interests
+          </button>
+        </div>
+        <div class="hobby-item">
+          <i class="fas fa-puzzle-piece"></i>
+          <h3>Problem Solving</h3>
+          <p>Tackling complex algorithms and coding challenges</p>
+          <button onclick="showHobbyDetails('problemsolving')" class="hobby-btn orange-btn">
+            <i class="fas fa-chess"></i> View Problem Solutions
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-palette card-icon"></i>
+        <h2>Creative & Personal Interests</h2>
+      </div>
+      <div class="hobby-grid">
+        <div class="hobby-item">
+          <i class="fas fa-camera"></i>
+          <h3>Photography</h3>
+          <p>Capturing beautiful moments and landscapes around Brampton</p>
+          <button onclick="showHobbyDetails('photography')" class="hobby-btn pink-btn">
+            <i class="fas fa-camera-retro"></i> View My Photo Gallery
+          </button>
+        </div>
+        <div class="hobby-item">
+          <i class="fas fa-music"></i>
+          <h3>Music</h3>
+          <p>Listening to inspiring music while coding and studying</p>
+          <button onclick="showHobbyDetails('music')" class="hobby-btn red-btn">
+            <i class="fas fa-headphones"></i> My Coding Playlist
+          </button>
+        </div>
+        <div class="hobby-item">
+          <i class="fas fa-globe"></i>
+          <h3>Cultural Exploration</h3>
+          <p>Learning about different cultures and exploring new places</p>
+          <button onclick="showHobbyDetails('culture')" class="hobby-btn teal-btn">
+            <i class="fas fa-map-marked-alt"></i> Cultural Adventures
+          </button>
+        </div>
+        <div class="hobby-item">
+          <i class="fas fa-gamepad"></i>
+          <h3>Strategic Gaming</h3>
+          <p>Playing strategy and puzzle games that challenge my mind</p>
+          <button onclick="showHobbyDetails('gaming')" class="hobby-btn indigo-btn">
+            <i class="fas fa-trophy"></i> Gaming Achievements
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-target card-icon"></i>
+        <h2>Future Goals & Aspirations</h2>
+      </div>
+      <div class="goals-timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3><i class="fas fa-graduation-cap"></i> Academic Excellence</h3>
+            <p>Complete my Computer Programming course with outstanding results</p>
+            <button onclick="showGoalDetails('academic')" class="goal-btn gold-btn">
+              <i class="fas fa-star"></i> Academic Goals
+            </button>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3><i class="fas fa-briefcase"></i> Professional Growth</h3>
+            <p>Secure an exciting internship in software development</p>
+            <button onclick="showGoalDetails('professional')" class="goal-btn emerald-btn">
+              <i class="fas fa-rocket"></i> Career Path
+            </button>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3><i class="fas fa-code-branch"></i> Open Source</h3>
+            <p>Contribute to meaningful open-source projects</p>
+            <button onclick="showGoalDetails('opensource')" class="goal-btn cyan-btn">
+              <i class="fas fa-code-branch"></i> Open Source Plans
+            </button>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3><i class="fas fa-lightbulb"></i> Innovation</h3>
+            <p>Build applications that solve real-world problems</p>
+            <button onclick="showGoalDetails('innovation')" class="goal-btn violet-btn">
+              <i class="fas fa-lightbulb"></i> Innovation Ideas
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <p><i class="fas fa-arrow-left"></i> <a href="index.html" style="color: #667eea; text-decoration: none;">Back to Home</a></p>
+        </div>
+        <div class="footer-section">
+          <h4>Connect With Me</h4>
+          <div class="footer-social-links">
+            <a href="https://www.linkedin.com/in/ashanpreet-dhillon-2837aa333/" target="_blank" class="footer-link">
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://github.com/dhillonashan2-dev" target="_blank" class="footer-link">
+              <i class="fab fa-github"></i> GitHub Pages
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Hobby Details Functions
+    function showHobbyDetails(hobby) {
+      const hobbyInfo = {
+        programming: {
+          title: 'Learning Programming Languages',
+          description: 'I\'m passionate about mastering multiple programming languages! Currently diving deep into:',
+          items: ['HTML/CSS - Building beautiful, responsive websites', 'JavaScript - Creating interactive web experiences', 'Python - Exploring data structures and algorithms', 'Java - Learning object-oriented programming concepts'],
+          icon: 'fas fa-laptop-code',
+          color: '#3498db'
+        },
+        webapps: {
+          title: 'Building Web Applications',
+          description: 'Creating exciting web projects that showcase my growing skills:',
+          items: ['This interactive portfolio website', 'Responsive design with CSS Grid and Flexbox', 'JavaScript animations and modal systems', 'Future projects: E-commerce sites, social platforms'],
+          icon: 'fas fa-globe-americas',
+          color: '#9b59b6'
+        },
+        ai: {
+          title: 'AI & Emerging Technologies',
+          description: 'Fascinated by the future of technology and artificial intelligence:',
+          items: ['Reading about machine learning algorithms', 'Exploring AI applications in web development', 'Following tech innovation trends', 'Planning to integrate AI into future projects'],
+          icon: 'fas fa-brain',
+          color: '#27ae60'
+        },
+        problemsolving: {
+          title: 'Problem Solving & Algorithms',
+          description: 'Love tackling complex challenges and improving my logical thinking:',
+          items: ['Solving coding puzzles and challenges', 'Learning data structures and algorithms', 'Debugging and optimizing code', 'Participating in programming competitions'],
+          icon: 'fas fa-chess',
+          color: '#f39c12'
+        },
+        photography: {
+          title: 'Photography Passion',
+          description: 'Capturing the beauty of life through my camera lens:',
+          items: ['Landscape photography around Brampton', 'Street photography and urban scenes', 'Learning composition and lighting techniques', 'Editing photos to enhance their visual appeal'],
+          icon: 'fas fa-camera-retro',
+          color: '#e91e63'
+        },
+        music: {
+          title: 'Music & Coding',
+          description: 'Music fuels my creativity and keeps me motivated while coding:',
+          items: ['Lo-fi beats for focused coding sessions', 'Electronic music for creative inspiration', 'Instrumental tracks for problem-solving', 'Creating the perfect coding atmosphere'],
+          icon: 'fas fa-headphones',
+          color: '#e74c3c'
+        },
+        culture: {
+          title: 'Cultural Exploration',
+          description: 'Embracing diversity and learning from different cultures:',
+          items: ['Exploring multicultural events in Brampton', 'Learning about different programming cultures', 'International tech communities and forums', 'Global perspectives on technology and innovation'],
+          icon: 'fas fa-map-marked-alt',
+          color: '#17a2b8'
+        },
+        gaming: {
+          title: 'Strategic Gaming',
+          description: 'Games that challenge my mind and improve my strategic thinking:',
+          items: ['Chess - for logical thinking and planning', 'Strategy games that improve problem-solving', 'Puzzle games that enhance pattern recognition', 'Gaming communities that discuss programming'],
+          icon: 'fas fa-trophy',
+          color: '#6f42c1'
+        }
+      };
+
+      const info = hobbyInfo[hobby];
+      const modal = document.createElement('div');
+      modal.className = 'hobby-modal';
+      modal.innerHTML = `
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2><i class="${info.icon}"></i> ${info.title}</h2>
+            <button class="modal-close" onclick="closeHobbyModal()">&times;</button>
+          </div>
+          <div class="modal-body">
+            <p style="margin-bottom: 20px; font-size: 1.1em;">${info.description}</p>
+            <ul class="hobby-list">
+              ${info.items.map(item => `<li><i class="fas fa-check-circle" style="color: ${info.color};"></i> ${item}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+      `;
+      document.body.appendChild(modal);
+      setTimeout(() => modal.classList.add('show'), 10);
+    }
+
+    // Goal Details Functions
+    function showGoalDetails(goal) {
+      const goalInfo = {
+        academic: {
+          title: 'Academic Excellence Goals',
+          description: 'My commitment to outstanding academic performance:',
+          items: ['Maintain high grades in all programming courses', 'Complete all assignments with creativity and precision', 'Participate actively in class discussions', 'Build impressive projects for course portfolios'],
+          icon: 'fas fa-star',
+          color: '#ffd700'
+        },
+        professional: {
+          title: 'Professional Growth Path',
+          description: 'Building my career foundation in software development:',
+          items: ['Secure internship at innovative tech company', 'Build professional network in tech industry', 'Develop portfolio of real-world applications', 'Learn industry best practices and standards'],
+          icon: 'fas fa-rocket',
+          color: '#50c878'
+        },
+        opensource: {
+          title: 'Open Source Contributions',
+          description: 'Giving back to the developer community:',
+          items: ['Contribute to beginner-friendly open source projects', 'Create useful tools for fellow students', 'Document and share learning resources', 'Collaborate with global developer community'],
+          icon: 'fas fa-code-branch',
+          color: '#00bcd4'
+        },
+        innovation: {
+          title: 'Innovation & Problem Solving',
+          description: 'Creating solutions that make a difference:',
+          items: ['Develop apps that solve real student problems', 'Use technology to help local community', 'Innovate in web accessibility and user experience', 'Create educational tools for future students'],
+          icon: 'fas fa-lightbulb',
+          color: '#8e44ad'
+        }
+      };
+
+      const info = goalInfo[goal];
+      const modal = document.createElement('div');
+      modal.className = 'hobby-modal';
+      modal.innerHTML = `
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2><i class="${info.icon}"></i> ${info.title}</h2>
+            <button class="modal-close" onclick="closeHobbyModal()">&times;</button>
+          </div>
+          <div class="modal-body">
+            <p style="margin-bottom: 20px; font-size: 1.1em;">${info.description}</p>
+            <ul class="hobby-list">
+              ${info.items.map(item => `<li><i class="fas fa-target" style="color: ${info.color};"></i> ${item}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+      `;
+      document.body.appendChild(modal);
+      setTimeout(() => modal.classList.add('show'), 10);
+    }
+
+    function closeHobbyModal() {
+      const modal = document.querySelector('.hobby-modal');
+      if (modal) {
+        modal.classList.add('hide');
+        setTimeout(() => {
+          if (modal.parentNode) {
+            modal.parentNode.removeChild(modal);
+          }
+        }, 300);
+      }
+    }
+
+    // Close modal when clicking outside
+    document.addEventListener('click', function(e) {
+      if (e.target.classList.contains('hobby-modal')) {
+        closeHobbyModal();
+      }
+    });
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeHobbyModal();
+      }
+    });
+  </script>
+</body>
+</html>
